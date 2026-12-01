@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Telatro</title>
+    <link rel="icon" type="image/png" href="card_bt.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        iframe {
+            width: 100vw;
+            height: 100vh;
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <iframe
+        src="https://raw.githubusercontent.com/s-ception/s-ception.github.io/v1.0/Balatro.html"
+        allowfullscreen
+        allow="autoplay; fullscreen">
+    </iframe>
+</body>
+</html>
