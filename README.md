@@ -3,7 +3,7 @@
 <div align="center" markdown="1">
 
 # Welcome to Scratch-Ception, Enjoy!
-This is a packaged "Griffpatch" project: [Scratch Emulator v0.23.3](https://scratch.mit.edu/projects/113321949). I did not make the project, just packaged it with [Absoloute Mod](https://absoloutemod.github.io)/[Snail IDE](https://snail-ide.js.org). Also, Griffpatch made their project, i'm not Griffpatch and this is unofficial. This also contains some [projects by me](play/ssbu.html). This has [Telatro](play/balatro.html) by [Tomcat](https://www.tomcat.sh) Too.
+This is a packaged "Griffpatch" project: [Scratch Emulator v0.23.3](https://scratch.mit.edu/projects/113321949). I did not make the project, just packaged it with [Absoloute Mod](https://absoloutemod.github.io)/[Snail IDE](https://snail-ide.js.org). Also, Griffpatch made their project, i'm not Griffpatch and this is unofficial. This also contains some [projects by me](play/ssbu.html). This has [Telatro](play/balatro.html) by [Tomcat](https://www.tomcat.sh) Too (If this is not legal, pls contact tomcat and me and I'll take it down). Please own Balatro before playing Telatro.
 <br>
 ![Kiwi](kiwi_35.png)
 <br>
